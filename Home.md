@@ -1,7 +1,9 @@
-# Eekmex Wiki
+# Eekmex Aerospace Learning Platform
 
 ## Subsystems
 
-### Electrical Power Subsystem
-### Data Handling Subsystem
-### Telemetry Subsystem
+### On-Board Data Handling
+### Global Positioning System
+### Sensors
+#### Barometric
+#### Inertial Measurement Unit
